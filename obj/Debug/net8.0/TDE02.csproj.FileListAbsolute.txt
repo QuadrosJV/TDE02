@@ -1,0 +1,14 @@
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\TDE02.GeneratedMSBuildEditorConfig.editorconfig
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\TDE02.AssemblyInfoInputs.cache
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\TDE02.AssemblyInfo.cs
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\TDE02.csproj.CoreCompileInputs.cache
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\bin\Debug\net8.0\TDE02.exe
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\bin\Debug\net8.0\TDE02.deps.json
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\bin\Debug\net8.0\TDE02.runtimeconfig.json
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\bin\Debug\net8.0\TDE02.dll
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\bin\Debug\net8.0\TDE02.pdb
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\TDE02.dll
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\refint\TDE02.dll
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\TDE02.pdb
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\TDE02.genruntimeconfig.cache
+C:\BACK END\DesenvolvimentoBackEndSeg\TDE02\obj\Debug\net8.0\ref\TDE02.dll
